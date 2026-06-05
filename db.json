@@ -1,0 +1,19 @@
+{
+  "users": [
+    { "id": 1, "name": "Admin User", "email": "admin@riwi.com", "password": "admin123", "role": "admin" },
+    { "id": 2, "name": "Juan Pérez", "email": "juan@riwi.com", "password": "user123", "role": "user" },
+    { "id": 3, "name": "María López", "email": "maria@riwi.com", "password": "user123", "role": "user" }
+  ],
+  "spaces": [
+    { "id": 1, "name": "Sala Alfa", "type": "Sala de reuniones", "capacity": 10, "location": "Piso 1", "status": "available" },
+    { "id": 2, "name": "Oficina Norte", "type": "Oficina privada", "capacity": 4, "location": "Piso 2", "status": "available" },
+    { "id": 3, "name": "Auditorio Central", "type": "Auditorio", "capacity": 100, "location": "Piso 1", "status": "available" },
+    { "id": 4, "name": "Coworking Beta", "type": "Coworking", "capacity": 20, "location": "Piso 3", "status": "available" },
+    { "id": 5, "name": "Sala Beta", "type": "Sala de reuniones", "capacity": 8, "location": "Piso 2", "status": "available" }
+  ],
+  "reservations": [
+    { "id": 1, "userId": 2, "userName": "Juan Pérez", "spaceId": 1, "spaceName": "Sala Alfa", "date": "2026-06-10", "startTime": "09:00", "endTime": "11:00", "reason": "Reunión de equipo", "status": "approved" },
+    { "id": 2, "userId": 3, "userName": "María López", "spaceId": 4, "spaceName": "Coworking Beta", "date": "2026-06-11", "startTime": "14:00", "endTime": "17:00", "reason": "Trabajo remoto", "status": "pending" },
+    { "id": 3, "userId": 2, "userName": "Juan Pérez", "spaceId": 2, "spaceName": "Oficina Norte", "date": "2026-06-12", "startTime": "10:00", "endTime": "12:00", "reason": "Llamada con cliente", "status": "pending" }
+  ]
+}
